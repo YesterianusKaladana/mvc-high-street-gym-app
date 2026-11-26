@@ -16,13 +16,13 @@ const port = 8080;
 // Configure Cross-Origin Resource Sharing (CORS) to allow requests from the React frontend
 const corsOptions = {
   // Allow requests from the frontend running on localhost:5173
-  origin: "http://localhost:5173 ",
+  origin: "http://localhost:5173",
 
   // Allow the specified HTTP methods
   methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
 
   // Allow the headers used by the frontend, including the authentication key
-  allowedHeaders: ["Content-Type", "x-auth-key"],
+  allowedHeaders: ["Content-Type", "x-auth-key", "x-test-preflight"],
 };
 
 // Apply CORS to all routes
