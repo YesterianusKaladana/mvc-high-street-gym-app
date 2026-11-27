@@ -22,7 +22,7 @@ const corsOptions = {
   methods: ["GET", "POST", "PUT", "PATCH", "DELETE", "OPTIONS"],
 
   // Allow the headers used by the frontend, including the authentication key
-  allowedHeaders: ["Content-Type", "x-auth-key", "x-test-preflight"],
+  allowedHeaders: ["Content-Type", "x-auth-key"],
 };
 
 // Apply CORS to all routes
