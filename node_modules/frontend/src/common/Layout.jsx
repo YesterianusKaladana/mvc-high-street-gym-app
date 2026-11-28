@@ -1,4 +1,3 @@
-
 import { FaDumbbell, FaCalendarAlt, FaBlog, FaUser } from "react-icons/fa";
 import { TbLogout, TbLogin } from "react-icons/tb";
 import { Outlet, useNavigate, useLocation } from "react-router";

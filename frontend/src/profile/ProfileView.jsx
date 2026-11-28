@@ -1,4 +1,3 @@
-
 import { useState, useCallback, useEffect } from "react";
 import { useAuthenticate } from "../authentication/UseAuthenticate";
 import { fetchAPI } from "../api.mjs";
